@@ -2,5 +2,5 @@
 
 internal static class ChromeDriverVersionInfo
 {
-    internal const string VersionText = "158.0.8127.8800";
+    internal const string VersionText = "158.0.8127.9100";
 }
