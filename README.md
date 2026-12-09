@@ -1,6 +1,6 @@
 # NuGet package - Selenium WebDriver ChromeDriver
 
-[![NuGet Package](https://img.shields.io/badge/nuget-for%20Chrome%20v158-blue.svg)](https://www.nuget.org/packages/Selenium.WebDriver.ChromeDriver/158.0.8127.3600) [![NuGet Package](https://img.shields.io/badge/nuget-for%20Chrome%20v159-blue.svg)](https://www.nuget.org/packages/Selenium.WebDriver.ChromeDriver/159.0.8154.5900) [![NuGet Package](https://img.shields.io/badge/nuget-for%20Chrome%20v160-blue.svg)](https://www.nuget.org/packages/Selenium.WebDriver.ChromeDriver/160.0.8195.700-beta)
+[![NuGet Package](https://img.shields.io/badge/nuget-for%20Chrome%20v158-blue.svg)](https://www.nuget.org/packages/Selenium.WebDriver.ChromeDriver/158.0.8127.3600) [![NuGet Package](https://img.shields.io/badge/nuget-for%20Chrome%20v159-blue.svg)](https://www.nuget.org/packages/Selenium.WebDriver.ChromeDriver/159.0.8154.5900) [![NuGet Package](https://img.shields.io/badge/nuget-for%20Chrome%20v160-blue.svg)](https://www.nuget.org/packages/Selenium.WebDriver.ChromeDriver/160.0.8195.1900-beta)
 
 ## What's this?
 
@@ -20,7 +20,7 @@ For example, enter the following command in a terminal console where the current
 If you are using Chrome version 160:
 
 ```shell
-dotnet add package Selenium.WebDriver.ChromeDriver --version 160.0.8195.700-beta
+dotnet add package Selenium.WebDriver.ChromeDriver --version 160.0.8195.1900-beta
 ```
 
 If you are using Chrome version 159:
