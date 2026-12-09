@@ -1,7 +1,7 @@
 <Project>
   <PropertyGroup>
-    <Version>159.0.8154.59</Version>
-    <PackageVersion>$(Version)00</PackageVersion>
+    <Version>160.0.8195.7</Version>
+    <PackageVersion>$(Version)00-beta</PackageVersion>
     <SeleniumWebDriverVersion>4.54.0</SeleniumWebDriverVersion>
   </PropertyGroup>
 </Project>
