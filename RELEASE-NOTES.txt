@@ -1,3 +1,5 @@
+159.0.8154.5900
+- Chrome Driver 159.0.8154.59 release
 159.0.8154.3300
 - Chrome Driver 159.0.8154.33 release
 159.0.8154.1300
