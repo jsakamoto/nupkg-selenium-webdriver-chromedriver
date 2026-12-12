@@ -2,6 +2,6 @@
   <PropertyGroup>
     <Version>160.0.8195.19</Version>
     <PackageVersion>$(Version)00-beta</PackageVersion>
-    <SeleniumWebDriverVersion>4.54.0</SeleniumWebDriverVersion>
+    <SeleniumWebDriverVersion>4.55.0</SeleniumWebDriverVersion>
   </PropertyGroup>
 </Project>
